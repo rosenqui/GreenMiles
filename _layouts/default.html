@@ -1,36 +1,65 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="google-site-verification" content="d_8wBfxFAPzKsJf5ipJ3tHrVGLSRcJ1fvIIp15QQkrE" />
-    <link rel="icon" type="image/png" href="https://www.pionpowertech.com/favicon.ico" />
+<html lang="{{ site.lang | default: " en-US" }}">
 
-    {% seo title=false %}
-    <title>{{ site.title }}</title>
-    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
-    <!--[if lt IE 9]>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="d_8wBfxFAPzKsJf5ipJ3tHrVGLSRcJ1fvIIp15QQkrE" />
+  <link rel="icon" type="image/png" href="https://www.pionpowertech.com/favicon.ico" />
+
+  {% seo title=false %}
+  <title>{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ " /assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
+  <!--[if lt IE 9]>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
     <![endif]-->
-    {% include head-custom.html %}
-    {% include head-custom-google-analytics.html %}
-  </head>
-  <body>
-    <div class="wrapper">
-      <header>
-        <h1>{{ site.title | default: site.github.repository_name }}</h1>
+  {% include head-custom.html %}
+  {% include head-custom-google-analytics.html %}
 
-        {% if site.logo %}
-          <img src="{{site.logo | relative_url}}" alt="Logo" />
-        {% endif %}
+  <!-- FAQ Schema for Rich Search Results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the Pion Power GreenMiles referral code?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use referral code 200BONUS when signing up for Pion Power GreenMiles to earn 200 bonus points, equivalent to $20 in reward value."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do Pion Power GreenMiles rewards work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Every 1,000 kWh charged equals 1,000 Green Points, and every 1,000 points equals a $100 cash reward sent by cheque at the end of the calendar year."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
 
-        <p>{{ site.description | default: site.github.project_tagline }}</p>
-      </header>
-      <section>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>{{ site.title | default: site.github.repository_name }}</h1>
+
+      {% if site.logo %}
+      <img src="{{site.logo | relative_url}}" alt="Logo" />
+      {% endif %}
+
+      <p>{{ site.description | default: site.github.project_tagline }}</p>
+    </header>
+    <section>
       {{ content }}
-      </section>
-    </div>
-    <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
-  </body>
+    </section>
+  </div>
+  <script src="{{ " /assets/js/scale.fix.js" | relative_url }}"></script>
+</body>
+
 </html>
