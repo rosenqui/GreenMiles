@@ -1,4 +1,25 @@
 <style>
+  .bonus-copy-button {
+    appearance: none;
+    background: none;
+    border: 0;
+    color: #0969da;
+    cursor: pointer;
+    font: inherit;
+    margin: 0;
+    padding: 0;
+    text-decoration: underline;
+  }
+
+  .bonus-copy-button.copied {
+    color: #2da44e;
+  }
+
+  .bonus-copy-button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
   @media (prefers-color-scheme: dark) {
     html {
       /* Automatically inverts the light theme cleanly */

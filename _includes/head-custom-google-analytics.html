@@ -11,19 +11,34 @@
 </script>
 
 <script>
-    function copyBonusCode() {
-    navigator.clipboard.writeText('200BONUS').then(() => {
-        const link = document.getElementById('bonusLink');
-        
-        // Save the original text and switch it to confirmation text
-        link.innerText = 'Copied!';
-        link.style.color = '#2da44e'; // Changes text color to green
-        
-        // Switch it back to normal after 2 seconds
-        setTimeout(() => {
-        link.innerText = 'click here';
-        link.style.color = '#0969da'; // Switches back to link blue
+    async function copyBonusCode(button) {
+        let copied = false;
+
+        try {
+            if (navigator.clipboard && window.isSecureContext) {
+                await navigator.clipboard.writeText('200BONUS');
+                copied = true;
+            } else {
+                const textArea = document.createElement('textarea');
+                textArea.value = '200BONUS';
+                textArea.setAttribute('readonly', '');
+                textArea.style.position = 'fixed';
+                textArea.style.opacity = '0';
+                document.body.appendChild(textArea);
+                textArea.select();
+                copied = document.execCommand('copy');
+                document.body.removeChild(textArea);
+            }
+        } catch (error) {
+            copied = false;
+        }
+
+        button.textContent = copied ? 'Copied!' : 'Unable to copy';
+        button.classList.toggle('copied', copied);
+
+        window.setTimeout(() => {
+            button.textContent = 'click here';
+            button.classList.remove('copied');
         }, 2000);
-    });
     }
 </script>
