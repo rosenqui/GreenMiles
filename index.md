@@ -36,7 +36,7 @@ To qualify for GreenMiles and redeem the `200BONUS` code, you must meet three re
 
 3. **New Program Enrollment:** The code must be entered during your initial GreenMiles registration inside the mobile app — it cannot be applied retroactively or used as a hardware checkout discount code.
 
-## How to Redeem
+## How to use the Pion Power GreenMiles referral code
 
 1. Download the [Pion Power app](https://www.pionpowertech.com/support/download) and connect your eligible charger to your home Wi-Fi.
 
@@ -53,6 +53,14 @@ No. Pion Power only allows referral codes to be entered when you first activate 
 **Does GreenMiles work with time-of-use (TOU) or ultra-low overnight electricity rates in Ontario and across Canada?**
 
 Yes. GreenMiles tracks total kilowatt-hours (kWh) delivered by your charger regardless of the time of day you schedule your charging sessions.
+
+**How much can I expect to earn?**
+
+It depends on how much you drive and charge at home. If you are driving 20,000 km/year, you'll typically use around 4,000 kWh. If you do all of your charging at home, that will earn you 4,000 points. That's $400 CAD/year, plus you can get another 220 welcome/referral points ($22 CAD) in your first year.
+
+**When do I get paid?**
+
+Annual payouts typically process at year-end, with cheques or direct deposits issued in early spring.
 
 **Where can I read the official program terms?**
 
