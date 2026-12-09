@@ -1,7 +1,7 @@
 # Site Settings
 title: "Pion Power GreenMiles Referral Code: 200BONUS"
 description: "Use referral code 200BONUS when signing up for Pion Power GreenMiles."
-image: "https://cdn.shopify.com/s/files/1/0649/9703/2123/files/page-greenmiles-logo.svg"
+lang: en_CA
 baseurl: ""
 url: "https://greenmiles.rosenquist.com"
 
@@ -17,3 +17,10 @@ plugins:
 # Theme Configuration
 remote_theme: pages-themes/minimal@v0.2.0
 google_analytics: AW-18423098527
+
+# Sets your site-wide og:image meta tag
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /page-greenmiles-logo.png
